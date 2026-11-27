@@ -32,7 +32,7 @@ Git / GitHub [█████░░░░░] 50%
 
 ## Learning Roadmap
 
-See [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) for my full 6-semester plan.
+See [LEARNING_ROADMAP.md](./LEARNING_ROADMAP.md) for my full 8-semester plan.
 
 ## Progress Tracker
 
